@@ -8,3 +8,4 @@ C was created in the 1970s. It is still used for software where speed and close 
 <img width="1226" height="497" alt="Screenshot 2026-12-11 002415" src="https://github.com/user-attachments/assets/fc30935f-56c6-482e-b46c-69ed26fbdccb" />
 
 <hr>
+<hr>
